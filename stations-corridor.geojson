@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"name": "Tesla Supercharger", "operator": "Tesla", "power": "250 kW DC Fast", "access": "customers", "hours": "24/7", "connectors": "NACS x4"},
+      "geometry": {"type": "Point", "coordinates": [-122.68045, 45.51844]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Multi-Protocol Station", "operator": "Unknown", "power": "DC Fast+", "access": "public", "hours": "Unknown", "connectors": "J-1772 + CCS + CHAdeMO"},
+      "geometry": {"type": "Point", "coordinates": [-122.6739, 45.5161]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Blink", "operator": "Blink", "power": "7.2 kW L2", "access": "public", "hours": "Unknown", "connectors": "J-1772"},
+      "geometry": {"type": "Point", "coordinates": [-122.6762, 45.5187]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Blink", "operator": "Blink", "power": "Level 2", "access": "public", "hours": "Unknown", "connectors": "J-1772"},
+      "geometry": {"type": "Point", "coordinates": [-122.6742, 45.5154]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Blink", "operator": "Blink", "power": "Level 2", "access": "public", "hours": "Unknown", "connectors": "J-1772"},
+      "geometry": {"type": "Point", "coordinates": [-122.6739, 45.5161]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "ChargePoint", "operator": "ChargePoint", "power": "Level 2", "access": "public", "hours": "Unknown", "connectors": "J-1772"},
+      "geometry": {"type": "Point", "coordinates": [-122.6763, 45.5113]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "EVgo", "operator": "EVgo", "power": "480V DC Fast", "access": "public", "hours": "24/7", "connectors": "CCS + CHAdeMO"},
+      "geometry": {"type": "Point", "coordinates": [-122.6955, 45.5339]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Electrify America", "operator": "Electrify America", "power": "150/50 kW DC Fast", "access": "public", "hours": "24/7", "connectors": "CCS + CHAdeMO"},
+      "geometry": {"type": "Point", "coordinates": [-122.6241, 45.5135]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Tesla Supercharger", "operator": "Tesla", "power": "250 kW DC Fast", "access": "public", "hours": "24/7", "connectors": "NACS x12"},
+      "geometry": {"type": "Point", "coordinates": [-122.6360, 45.5337]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Tesla Supercharger", "operator": "Tesla", "power": "325 kW DC Fast", "access": "public", "hours": "24/7", "connectors": "NACS x8"},
+      "geometry": {"type": "Point", "coordinates": [-122.7224, 45.4860]}
+    }
+  ]
+}

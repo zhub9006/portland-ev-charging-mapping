@@ -1,0 +1,12 @@
+id,name,operator,address,latitude,longitude,connector_types,power,access,hours,distance_from_center_m,network
+ea805-sw-broadway,Tesla Supercharger,Tesla,805 SW Broadway, Portland, OR 97205,45.51844,-122.68045,NACS (4 stalls),250 kW DC Fast,Customers,24/7,317,Supercharger
+multi-protocol-downtown,Multi-Protocol Charging Station,Unknown,Downtown Portland, OR,45.5161,-122.6739,J-1772 + CCS + CHAdeMO,DC Fast+,Public,Unknown,644,
+blink-sw-4th,Blink,Blink,Downtown Portland, OR,45.5187,-122.6762,J-1772,7.2 kW Level 2,Public,Unknown,565,Blink
+blink-sw-madison,Blink,Blink,Downtown Portland, OR,45.5154,-122.6742,J-1772,Level 2,Public,Unknown,624,Blink
+blink-sw-6th,Blink,Blink,Downtown Portland, OR,45.5161,-122.6739,J-1772,Level 2,Public,Unknown,735,Blink
+chargepoint-downtown,ChargePoint,ChargePoint,Downtown Portland, OR,45.5113,-122.6763,J-1772,Level 2,Public,Unknown,682,ChargePoint
+blink-se-powell,Blink,Blink,SE Powell Blvd, Portland, OR,45.4969,-122.6351,J-1772,Level 2,Public,Unknown,1600,Blink
+evgo-nw-raleigh,EVgo,EVgo,2170 NW Raleigh St, Portland, OR,45.5339,-122.6955,CCS + CHAdeMO,480V DC Fast,Public (24/7),24/7,2253,EVgo
+electrify-america-hawthorne,Electrify America,Electrify America,3805 SE Hawthorne Blvd, Portland, OR 97214,45.5135,-122.6241,CCS (4) + CHAdeMO (1),150/50 kW DC Fast,Public (24/7),24/7,4533,Electrify America
+tesla-ne-weidler,Tesla Supercharger,Tesla,3030 NE Weidler St, Portland, OR 97232,45.5337,-122.6360,NACS (12 stalls),250 kW DC Fast,Public (24/7),24/7,4106,Supercharger
+tesla-sw-beaverton-hillsdale,Tesla Supercharger,Tesla,4439 SW Beaverton Hillsdale Hwy, Portland, OR 97221,45.4860,-122.7224,NACS (8 stalls),325 kW DC Fast,Public (24/7),24/7,4564,Supercharger
